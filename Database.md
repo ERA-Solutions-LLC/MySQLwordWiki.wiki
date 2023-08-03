@@ -10,17 +10,21 @@ accurate, consistent, and follows defined constraints.
 # Creating a Database
 You can use the syntax CREATE to make a database to use in your MySQL environment. To be able to make a 
 database you can follow the example:
+
 ```sql
 CREATE DATABASE database_name;
 ```
+
 This will create a database that you have named and it will be ready to use to store data.
 
 # Using a database
 After creating a database or want to use a different database you can use the USE syntax to be able to 
 manipulate data in that specific database. Using a database can be followed by the example:
+
 ```sql
 USE database_name;
 ```
+
 This will select the database you want to use. 
 
 
