@@ -21,6 +21,25 @@ DELETE FROM table_name;
 
 DELETE FROM table_name WHERE conditions;
 ```
+It can look like something like this also:
+```sql
+# Deleting all the data in the table 'sellingProducts'
+DELETE FROM sellingProducts;
+
+# Deleting a specific data in the table 'sellingProducts' 
+DELETE FROM products WHERE product_id = 3;
+```
+In the first example above it is deleting all the data in the table. In the second example it is only deleting all the 
+data in the row that has the number 3 of "product_id". This can be further specific using more detailed conditions.
+
+
+
+
+
+
+
+
+
 
 
 
