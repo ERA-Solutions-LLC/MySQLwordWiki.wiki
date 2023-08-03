@@ -15,7 +15,7 @@ CREATE TABLE table_name (
     ...
 );
 
-###  A complete table can look like this 
+##  A complete table can look like this 
 
 CREATE TABLE students (
     student_id INT PRIMARY KEY,
