@@ -8,3 +8,9 @@ To create a new database in MySQL, you can use the following SQL command:
 
 ```sql
 CREATE DATABASE database_name;
+
+CREATE TABLE table_name (
+    column1 datatype,
+    column2 datatype,
+    ...
+);
