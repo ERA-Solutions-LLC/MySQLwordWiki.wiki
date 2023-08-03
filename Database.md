@@ -19,7 +19,7 @@ This will create a database that you have named and it will be ready to use to s
 After creating a database or want to use a different database you can use the USE syntax to be able to 
 manipulate data in that specific database. Using a database can be followed by the example:
 ```sql
-USE database_name;
+CREATE DATABASE database_name;
 ```
 This will select the database you want to use. 
 
