@@ -1,6 +1,8 @@
 # MySQL Vocabulary: Create
 
 In MySQL, the term "CREATE" refers to the action of creating a new database, tables.
+The "CREATE" action in MySQL is essential for setting up databases, defining tables. 
+It forms the foundation for structuring and managing data within a MySQL environment.
 
 ## Creating a New Database
 
@@ -17,8 +19,6 @@ CREATE TABLE table_name (
     column2 datatype,
 );
 ```
-
-The "CREATE" action in MySQL is essential for setting up databases, defining tables. It forms the foundation for structuring and managing data within a MySQL environment.
 
 
 
