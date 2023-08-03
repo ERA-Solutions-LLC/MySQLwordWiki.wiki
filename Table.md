@@ -18,15 +18,15 @@ CREATE TABLE table_name (
 #  A complete table can look like this 
 
 CREATE TABLE students (
-    student_id INT PRIMARY KEY,
+    student_id INT,
     first_name VARCHAR(50),
     last_name VARCHAR(50),
     age INT,
     email VARCHAR(100)
 );
 ``` 
-
-
+The first example demonstrates the way tables are made. While the second example shows how it is put into practice, 
+as you can see first comes a column name then the datatype.
 
 
 
