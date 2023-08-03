@@ -12,10 +12,29 @@ FROM is used together with other MySQL clauses, such as SELECT, JOIN, and WHERE,
 is one of the basic building blocks that can create simple queries or complex queries. In the following examples it will
 outline how FROM is used in queries. 
 
-In this example it will use SELECT and FROM to choose all the columns using the asterisk (*) to retrieve data from a table.
+#### Retrieving data using FROM 
+
+ In this example it will use SELECT and FROM to choose all the columns using the asterisk (*) to retrieve data from a table.
 ```sql
 SELECT * FROM table_name;
 ```
+All the same the FROM clause can be used in conjunction with the WHERE clause. For example:
+```sql
+SELECT * FROM table_name WHERE conditions;
+```
+In this example it further extends the importance of FROM in query building. 
+
+#### Using FORM in joins 
+
+FORM clause is also used in join junctions to specify the table that is being joined. For example:
+```sql
+SELECT a.id, a.name, b.name statuss
+FROM students a 
+JOIN exampleSTU b on a.schoolID=b.schoolID;
+```
+
+
+
 
 
 
