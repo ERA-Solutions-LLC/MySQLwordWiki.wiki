@@ -1,4 +1,4 @@
-# MySQL Vocabulary: Create
+# CREATE
 
 In MySQL, the term "CREATE" refers to the action of creating a new database, tables.
 The "CREATE" action in MySQL is essential for setting up databases, defining tables. 
