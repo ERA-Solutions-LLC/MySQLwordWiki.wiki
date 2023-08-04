@@ -28,9 +28,9 @@ In this example it further extends the importance of FROM in query building.
 
 FORM clause is also used in join junctions to specify the table that is being joined. For example:
 ```sql
-SELECT a.id, a.name, b.name statuss
-FROM students a 
-JOIN exampleSTU b on a.schoolID=b.schoolID;
+SELECT column1, column2
+FROM table1 
+JOIN table2 on table1.column = table2.column;
 ```
 
 
