@@ -16,13 +16,13 @@ CREATE TABLE table_name (
     ...
 );
 ```
-In the table creation it also contains the column creation where you have to define a name and a datatype.
+In the table creation it also contains the column creation where it must have a defined name and datatype.
 
 ### Making columns in a already defined table
 
-You can also add/create a column in a already defined table without having to remake the table. This is
-very useful because if you forget to add a column or need to add more columns to a table without the needing
-to remake the whole table, you can use the ALTER TABLE with the ADD COLUMN syntax to add a column. For example:
+A column can also be added in a already defined table without having to remake the table. This is
+very useful when a column has not been added yet or forgetting to add a column into a table. In this example the 
+ALTER TABLE is used with the ADD COLUMN syntax to add a column: 
 ```sql
 ALTER TABLE table_name 
 ADD COLUMN new_column_name datatype;
