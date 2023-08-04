@@ -1,10 +1,10 @@
 # FROM
 
-FROM is a crucial keyword used in MySQL queries to specify the tables from which you want to retrieve 
-data. The FROM clause forms the foundation for querying and manipulating data in a database. The FROM 
-keyword is important in constructing SQL queries by defining the data source for data retrieval, this allows 
+FROM is a crucial keyword used in MySQL queries to specify the tables from which data can be retrieved. The 
+FROM clause forms the foundation for querying and manipulating data in a database. The FROM keyword is 
+important in constructing SQL queries by defining the data source for data retrieval, this allows 
 data to be retrieved and filtered. Understanding how to use the FROM clause effectively is important for querying 
-and manipulating data to meet your specific requirements.
+and manipulating data to meet specific requirements.
 
 # Using FROM
 
