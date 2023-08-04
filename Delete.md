@@ -1,10 +1,10 @@
 # Delete
 
 DELETE refers to the action of removing specific records from a table based on specified 
-conditions or removing all the data in a table. The DELETE statement allows you to selectively 
-eliminate data from a table while leaving the table structure intact. The DELETE statement is necessary 
-to maintain and cleaning your data. Using DELETE can remove unwanted dated such as outdated data, or 
-incorrect data, duplicated data, and can free up space by removing records you no longer need.
+conditions or removing all the data in a table. The DELETE statement allows data to selectively 
+be eliminated from a table while leaving the table structure intact. The DELETE statement is necessary 
+to maintain and cleaning data. Using DELETE can remove unwanted dated such as outdated data, or 
+incorrect data, duplicated data, and can free up space by removing records that are no longer need.
 
 # Using DELETE
 
