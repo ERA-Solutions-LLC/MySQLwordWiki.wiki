@@ -1,7 +1,11 @@
-# Welcome to MySQL Word Glossary
-This glossary provides essential terms and definitions related to MySQL words 
-and syntaxes. This is designed to be your go-to resource for understanding key terms and concepts related to MySQL. New to MySQL or an experienced professional, this glossary aims to provide clear and concise explanations of terminology you may encounter.
-Whether exploring a new topic, needing to refresh memory, or seeking clarification on technical language, this glossary is here to assist. 
+# Welcome to MySQL Word Wiki
+
+This word wiki provides essential terms and definitions related to MySQL words 
+and syntaxes. This is designed to be your go-to resource for understanding key terms and concepts related to MySQL. New to MySQL or an experienced professional, this word wiki aims to provide clear and concise explanations of terminology you may encounter.
+Whether exploring a new topic, needing to refresh memory, or seeking clarification on technical language, this word wiki is here to assist. 
 Navigate through MySQL terms to deepen MySQL knowledge and make the most learning about MySQL. 
 
-## How to use 
+## Navigating through MySQL Word Wiki
+
+To navigate through the MySQL Word Wiki look towards the right side. A series of MySQL terms will be displayed, feel free to click on the terms to
+learn more about them. To see all the terms in the MySQL Word Wiki click
