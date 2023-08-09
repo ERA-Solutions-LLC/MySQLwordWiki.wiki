@@ -1,9 +1,8 @@
 # Column
 
-A column is a element within a table that holds data related to a specific attribute or property 
-of the records stored in the table. Columns define the structure of the table and determine the type 
-of data that can be stored. Columns play a crucial role in organizing and categorizing data within a 
-table. Each column represents a unique attribute or property of the entity being stored. 
+A [column](https://github.com/ERA-Solutions-LLC/MySQLwordWiki/wiki/Column) is a element within a [table](https://github.com/ERA-Solutions-LLC/MySQLwordWiki/wiki/Table) that holds data related to a specific attribute or property 
+of the records stored in the table. Columns define the structure of the [table](https://github.com/ERA-Solutions-LLC/MySQLwordWiki/wiki/Table) and determine the type of data that can be stored. Columns play a crucial role in organizing and categorizing data within a 
+[table](https://github.com/ERA-Solutions-LLC/MySQLwordWiki/wiki/Table). Each [column](https://github.com/ERA-Solutions-LLC/MySQLwordWiki/wiki/Column) represents a unique attribute or property of the entity being stored. 
 
 # Creating Columns
 
