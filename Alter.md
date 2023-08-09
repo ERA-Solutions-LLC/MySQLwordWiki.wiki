@@ -1,6 +1,6 @@
 # ALTER
 
-ALTER refers to the action of modifying the structure of an existing [table](https://github.com/ERA-Solutions-LLC/MySQLwordWiki/wiki/Table) or [column](https://github.com/ERA-Solutions-LLC/MySQLwordWiki/wiki/Column). 
+[ALTER](https://github.com/ERA-Solutions-LLC/MySQLwordWiki/wiki/Alter) refers to the action of modifying the structure of an existing [table](https://github.com/ERA-Solutions-LLC/MySQLwordWiki/wiki/Table) or [column](https://github.com/ERA-Solutions-LLC/MySQLwordWiki/wiki/Column). 
 ALTER statement allows to make changes to the definition of these objects without 
 dropping and recreating them. The ALTER statement is essential for adapting database 
 schemas as the application evolves. It allows the addition of new columns to an existing [table](https://github.com/ERA-Solutions-LLC/MySQLwordWiki/wiki/Table),
