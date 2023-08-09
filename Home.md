@@ -7,5 +7,5 @@ Navigate through MySQL terms to deepen MySQL knowledge and make the most learnin
 
 ## Navigating through MySQL Word Wiki
 
-To navigate through the MySQL Word Wiki look towards the right side. A series of MySQL terms will be displayed, feel free to click on the terms to
-learn more about them. To see all the terms in the MySQL Word Wiki click
+To navigate through the MySQL Word Wiki look towards the right side. A series of pages will be displayed with MySQL words, feel free to click
+on the word pages to learn more about them. To see all the word pages click on the "See 
