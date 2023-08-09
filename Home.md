@@ -9,5 +9,4 @@ Navigate through MySQL terms to deepen MySQL knowledge and make the most learnin
 
 To navigate through the MySQL Word Wiki look towards the right side. A series of pages will be displayed with MySQL words, feel free to click
 on the word pages to learn more about them. To see all the word pages click on the "Show more pages" and scroll through the pages to find a specific
-word. You may also travel to different word pages through links to learn more about the word stated. For example clicking the word [Alter](https://github.com/ERA-Solutions-LLC/MySQLwordWiki/wiki/Alter) will show 
-the word page of Alter. 
+word. You may also travel to different word pages through links to learn more about the word stated. For example clicking the word [Alter](https://github.com/ERA-Solutions-LLC/MySQLwordWiki/wiki/Alter) will show the word page for Alter. 
