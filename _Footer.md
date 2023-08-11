@@ -1,17 +1,17 @@
-## ERA Solutions LLC Backend Development Team
+# ERA Solutions LLC Backend Development Team
 
 ***
 
-### CEO: Hector Guerra
+## CEO: Hector Guerra
 
 ***
-### Backend Developers:
+## Backend Developers:
 ***
 
-### Danny Ken
-### Aaron Doran
-### Anthony Rosado-Coll
-### Charles Best-Zambrana
-### Jenrri Molina-Mejia
-### Joshua Hammond
-### Stirling Smith
+## Danny Ken
+## Aaron Doran
+## Anthony Rosado-Coll
+## Charles Best-Zambrana
+## Jenrri Molina-Mejia
+## Joshua Hammond
+## Stirling Smith
