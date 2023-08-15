@@ -7,6 +7,13 @@ that must all be true. This allows precise data to be filter based on multiple c
 information needed from a database.
 
 ## Using AND 
-
-
+The AND operator is used to create multiple conditions that must be true to retrieve data. In the following example it will show the
+creation of two conditions which must be true to retrieve data : 
+```sql
+SELECT column1, column2, ...
+FROM table_name
+WHERE condition1 AND condition2 AND ...;
+```
+This shows the first condition being declared after the WHERE statement, however using the AND operator will add another condition which must be 
+fulfilled to retrieve data. 
 
