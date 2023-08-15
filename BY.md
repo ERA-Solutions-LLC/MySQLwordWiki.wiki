@@ -12,7 +12,7 @@ ORDER BY: The ORDER BY clause is used to sort the result set of a SELECT query. 
 SELECT column1 
 FROM table1
 ORDER BY column1 ASC;
-``
+```
 
 GROUP BY: The GROUP BY clause is used to group rows with the same values in specified columns. The BY keyword is used to denote the columns by which the grouping should be done.
 ```sql
