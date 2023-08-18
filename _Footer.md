@@ -1,10 +1,6 @@
 # ERA Solutions LLC Backend Development Team
 
 ***
-
-## CEO: Hector Guerra
-
-***
 ## Backend Developers:
 ***
 
