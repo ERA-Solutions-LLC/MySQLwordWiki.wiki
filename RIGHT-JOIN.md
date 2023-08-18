@@ -9,6 +9,9 @@ FROM table1
 RIGHT JOIN table2 
 ON table1.foreignColumn = table2.foreignColumn; # Here it is declaring the same column between the two tables otherwise the Foreign Key Column
 ```
+Here it will join all of table2 to table1 and if there is no matching rows of table1 to table2, it will still show all of table2 but null value for table1. The opposite of LEFT JOIN will happen.
+
+
 
 
 
