@@ -5,6 +5,6 @@ TRUNCATE is used to quickly remove all rows from a table, while also resetting t
 TRUNCATE is used to quickly delete all data from a table while maintaining the table's structure. Unlike the DELETE statement, which removes rows one by one and generates extensive logs, TRUNCATE provides a faster and more efficient way to clear a table. For example:
 
 ```sql
-TRUNCATE TABLE table_name;
+TRUNCATE table_name;
 ```
 This will remove all the data from all the rows in the table, however it will retain the table structure for new data needed to be inputted. 
